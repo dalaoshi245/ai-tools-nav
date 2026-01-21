@@ -1,0 +1,61 @@
+[00:00:01.281] Server  LOG     
+[00:00:01.281] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.281] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.282] Server  LOG       	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.282] Server  LOG     
+[00:00:01.282] Server  LOG       The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.282] Server  LOG       	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.282] Server  LOG     
+[00:00:01.342] Server  LOG     ✓ Ready in 1165ms
+[00:00:18.173] Server  LOG     ○ Compiling / ...
+[00:00:18.775] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:39.372] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:01:15.675] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:25.050] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:31.232] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:02:14.511] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:01.286] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:06:51.188] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:41.163] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:08:47.648] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:25.673] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:19:56.788] Server  LOG     ✓ Compiled in 45ms
+[00:20:27.693] Server  LOG     ✓ Compiled in 347ms
+[00:20:40.186] Server  LOG     ✓ Compiled in 121ms
+[00:20:48.257] Server  LOG     ✓ Compiled in 116ms
+[00:21:29.647] Server  LOG     ✓ Compiled in 0ms
+[00:21:56.318] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:54.711] Server  LOG     ✓ Compiled in 103ms
+[00:22:59.746] Server  LOG     ✓ Compiled in 97ms
+[00:23:05.050] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:05.240] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:05.260] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/admin/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:23:05.494] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:05.655] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:05.834] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:05.996] Server  ERROR   ⨯ Error: The default export is not a React Component in "/admin/page"
+[00:23:06.178] Server  LOG     ✓ Compiled in 903ms
+[00:23:07.102] Browser ERROR   uncaughtError: Error: The default export is not a React Component in "/admin/page"
+[00:23:18.937] Server  LOG     ✓ Compiled in 73ms
+[00:23:19.334] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:20.446] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:25.933] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:26.327] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:50.867] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:24:15.368] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:24.864] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:25.459] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:25:25.686] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:29.828] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:30.125] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:43.283] Server  LOG     ✓ Compiled in 103ms
+[00:27:59.146] Server  LOG     ✓ Compiled in 284ms
+[00:32:49.398] Server  LOG     ✓ Compiled in 68ms
+[00:33:02.057] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:39.597] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:57.106] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:35.021] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:45.408] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:39:00.074] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
